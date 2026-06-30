@@ -141,7 +141,7 @@ def analyze_color_features(colors):
         'colors': hsv_list,
         'avg_saturation': round(np.mean(saturations), 3),
         'max_saturation': round(max(saturations), 3),
-        'hue_spread': round(max(hues) - min(hueses), 3),
+        'hue_spread': round(max(hues) - min(hues), 3),
         'avg_value': round(np.mean(values), 3),
         'n_colors': len(hsv_list),
     }
@@ -183,8 +183,9 @@ def diagnose_colors(colors):
             })
 
     # 3.2 检测红绿冲突
-    from references.accessibility import check_palette_cb_safe
-    cb_result = check_palette_cb_safe(hex_list)
+    # 注意：check_palette_cb_safe 定义在 accessibility.md 中，使用前需将其代码复制到当前脚本
+    # cb_result = check_palette_cb_safe(hex_list)
+    cb_result = {}  # 占位：实际使用时从 accessibility.md 复制函数定义
     for deficiency, conflicts in cb_result.items():
         for c1, c2, dist in conflicts:
             issues.append({
@@ -289,10 +290,8 @@ def recommend_replacement(colors, issues, data_type='qualitative', discipline=No
         },
     }
 
-    # 有严重问题（error）→ 必须替换
-    has_error = any(i['severity'] == 'error' for i in issues)
-
-    if has_error or True:  # 有任何问题都推荐替换
+    # 有任何问题（error 或 warning）→ 推荐替换
+    if issues:
         # 学科映射优先
         if discipline and discipline in discipline_palettes:
             pal = discipline_palettes[discipline]

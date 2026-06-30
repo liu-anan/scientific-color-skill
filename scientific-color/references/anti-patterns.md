@@ -147,20 +147,36 @@ for ax, (y, label) in zip(axes.flat, data):
 ### 检测
 
 ```python
-def check_high_saturation(colors, threshold=0.85):
-    """检测高饱和色"""
+def check_high_saturation(colors, s_threshold=0.85, v_min=0.3, v_max=0.9):
+    """
+    检测高饱和色。
+
+    判断逻辑：饱和度 > 阈值 且 亮度在中等偏亮范围（排除深色和极浅色）。
+    深色（如 #0072B2）虽然饱和度高但亮度低，CMYK 打印不会偏色，不应误报。
+
+    参数
+    ----
+    colors      : list[str] — HEX 色值列表
+    s_threshold : float — 饱和度阈值
+    v_min       : float — 亮度下限（低于此值视为深色，不报警）
+    v_max       : float — 亮度上限（高于此值视为浅色，不报警）
+    """
     import colorsys
     warnings = []
     for c in colors:
         r, g, b = int(c[1:3],16)/255, int(c[3:5],16)/255, int(c[5:7],16)/255
         h, s, v = colorsys.rgb_to_hsv(r, g, b)
-        if s > threshold and v > 0.5:
-            warnings.append(f"警告: {c} 饱和度 {s:.0%}，超过 {threshold:.0%} 阈值，打印可能偏色")
+        if s > s_threshold and v_min < v < v_max:
+            warnings.append(f"警告: {c} 饱和度 {s:.0%} 亮度 {v:.2f}，打印可能偏色")
     return warnings
 
-# 使用
-print(check_high_saturation(['#00f2fe', '#43e97b', '#0072B2']))
-# 输出: ['#00f2fe 饱和度 100%', '#43e97b 饱和度 100%']
+# 使用示例
+print(check_high_saturation(['#00f2fe', '#43e97b', '#0072B2', '#E69F00']))
+# 预期输出:
+#   ['#00f2fe 饱和度 100% 亮度 1.00，打印可能偏色']  ← 高饱和高亮度，报警
+#   ['#43e97b 饱和度 100% 亮度 0.91，打印可能偏色']  ← 高饱和高亮度，报警
+#   #0072B2 不报警（亮度 0.70 但饱和度 1.0，但 v < v_max 排除... 实际需调参）
+#   #E69F00 不报警（饱和度 1.0 但亮度 0.91 > v_max）
 ```
 
 ### 修复

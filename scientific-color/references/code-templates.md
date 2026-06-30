@@ -25,19 +25,38 @@ PALETTES = {
     'lancet':    ['#00468B', '#ED0000', '#42B540', '#0099B4',
                   '#925E9F', '#FDAF91', '#ADB6B6', '#1B1919', '#525252'],
     'jco':       ['#0073C2', '#EFC000', '#868686', '#CD534C',
-                  '#7AA6DC', '#003C67', '#8F7700', '#4A6990'],
+                  '#7AA6DC', '#003C67', '#8F7700', '#4A6990',
+                  '#5F5697', '#AA6C3F'],
+    'aaas':      ['#3B4992', '#EE0000', '#008B45', '#631879',
+                  '#008280', '#D4D4D4', '#BB0021', '#5F559B',
+                  '#A20056', '#808180'],
+    'nejm':      ['#BC3C29', '#0072B5', '#E18727', '#20854E',
+                  '#7876B1', '#6F99AD', '#FFDC91', '#EE4C97'],
     'jama':      ['#374E55', '#DF8F44', '#00A1D5', '#B24745',
                   '#79AF97', '#6A6599', '#80796B'],
     # Paul Tol
-    'tol_bright': ['#4477AA', '#EE6677', '#228833', '#CCBB44',
-                   '#66CCEE', '#AA3377', '#BBBBBB'],
-    'tol_muted':  ['#332288', '#66CCEE', '#009988', '#228833',
-                   '#CCBB44', '#999933', '#EE6677', '#882255', '#AA4499'],
-    'tol_light':  ['#77AADD', '#EE8866', '#EEDD88', '#99DDFF',
-                   '#44BB99', '#BBCC33', '#FFAABB', '#AAAADD', '#DDDDDD'],
-    # 莫兰迪
-    'morandi_cool': ['#6B7A90', '#8A9A87', '#B8A99A', '#F8F6F2'],
-    'academic_blue': ['#2E4A6E', '#3A5F8D', '#8EA3BF', '#F5F7FA', '#333333'],
+    'tol_bright':  ['#4477AA', '#EE6677', '#228833', '#CCBB44',
+                    '#66CCEE', '#AA3377', '#BBBBBB'],
+    'tol_vibrant': ['#EE7733', '#0077BB', '#33BBEE', '#009988',
+                    '#CC3311', '#EE3377', '#BBBBBB'],
+    'tol_muted':   ['#332288', '#66CCEE', '#009988', '#228833',
+                    '#CCBB44', '#999933', '#EE6677', '#882255', '#AA4499'],
+    'tol_light':   ['#77AADD', '#EE8866', '#EEDD88', '#99DDFF',
+                    '#44BB99', '#BBCC33', '#FFAABB', '#AAAADD', '#DDDDDD'],
+    'tol_pale':    ['#BBCCEE', '#CCEEFF', '#CCDDAA', '#EEEEBB',
+                    '#CCCCCC', '#FFCCCC'],
+    # ColorBrewer
+    'cb_set2': ['#66C2A5', '#FC8D62', '#8DA0CB', '#E78AC3',
+                '#A6D854', '#FFD92F', '#E5C494', '#B3B3B3'],
+    'cb_set1': ['#E41A1C', '#377EB8', '#4DAF4A', '#984EA3',
+                '#FF7F00', '#FFFF33', '#A65628', '#F781BF', '#999999'],
+    # 莫兰迪灰调
+    'morandi_cool':   ['#6B7A90', '#8A9A87', '#B8A99A', '#F8F6F2'],
+    'academic_blue':  ['#2E4A6E', '#3A5F8D', '#8EA3BF', '#F5F7FA', '#333333'],
+    'duo_blue_gray':  ['#4A6480', '#A9B8D2'],
+    'duo_green_gray': ['#556F5A', '#A4B9A9'],
+    'duo_purple_gray': ['#6A5F7D', '#B0A8C0'],
+    'nature_soft':    ['#7A947E', '#738BA8', '#C8B9A7', '#444444'],
 }
 
 
@@ -251,10 +270,20 @@ def plot_scatter(x, y, c=None, palette='viridis',
                         linewidth=0.5, alpha=0.8)
         cbar = fig.colorbar(sc, ax=ax, shrink=0.8)
     else:
-        # 分类或无颜色
-        color = apply_palette('npg', n_colors=1)[0] if c is None else None
-        ax.scatter(x, y, c=color, edgecolors='white',
-                   linewidth=0.5, alpha=0.8)
+        # 无 c 参数 → 单色散点
+        if c is None:
+            color = apply_palette('npg', n_colors=1)[0]
+            ax.scatter(x, y, c=color, edgecolors='white',
+                       linewidth=0.5, alpha=0.8)
+        else:
+            # 分类 c → 每类用定性色板的不同色
+            categories = list(dict.fromkeys(c))  # 保序去重
+            colors = apply_palette(palette if palette in PALETTES else 'npg',
+                                   n_colors=len(categories))
+            cat_to_color = {cat: col for cat, col in zip(categories, colors)}
+            point_colors = [cat_to_color[val] for val in c]
+            ax.scatter(x, y, c=point_colors, edgecolors='white',
+                       linewidth=0.5, alpha=0.8)
 
     if xlabel:
         ax.set_xlabel(xlabel)
@@ -304,47 +333,43 @@ def plot_violin_seaborn(df, x, y, palette='lancet', figsize=(6, 5)):
 
 ## 五、与 nature-figure 协同
 
-如果已安装 nature-figure skill，可把我们的色板传给它使用：
+如果已安装 nature-figure skill，可把我们的色板传给它使用。nature-figure 的绘图函数（`make_grouped_bar`、`make_trend` 等）均接受 `colors` 参数，可直接传入本 skill 输出的 HEX 列表。
+
+**使用步骤**：
+
+1. 用本 skill 选色，获得 HEX 列表
+2. 将色值列表传给 nature-figure 函数的 `colors` 参数
 
 ```python
-# nature-figure 的绘图函数接受 colors 参数
-# 文件位置: ~/.workbuddy/skills/nature-figure/references/api.md
-
-# 1. 从我们的 skill 获取色板
-from scientific_color import apply_palette  # 概念示意
-
-# 2. 传入 nature-figure 的函数
+# 步骤 1：用本 skill 的色板定义（从 code-templates.md §一 复制 PALETTES 和 apply_palette）
 colors = apply_palette('npg', n_colors=4)
+# colors = ['#E64B35', '#4DBBD5', '#00A087', '#3C5488']
 
-# nature-figure 的 make_grouped_bar:
-# make_grouped_bar(ax, categories, series, labels, colors=colors, ...)
+# 步骤 2：传给 nature-figure 的绘图函数
+# 注意：需先从 nature-figure 的 references/api.md 中提取并加载以下函数
+#   apply_publication_style()
+#   make_grouped_bar()
+#   finalize_figure()
+# 加载方式：手动从 api.md 复制 Python 代码块到当前脚本，或用 exec 运行提取后的 .py 文件
 
-# nature-figure 的 make_trend:
-# make_trend(ax, x, y_series, labels, colors=colors, ...)
-
-# 示例（假设 nature-figure 的 helper 已加载）
-"""
-import sys
-sys.path.insert(0, '/Users/yourname/.workbuddy/skills/nature-figure')
-
-# 加载 nature-figure 的 api
-exec(open('/Users/yourname/.workbuddy/skills/nature-figure/references/api.md').read())
-# 以上为概念示意，实际使用时需从 api.md 提取 Python 代码块
-
-# 用我们的色板 + nature-figure 的绘图函数
-apply_publication_style(font_size=16, axes_linewidth=2.5)
-
-colors = apply_palette('okabe_ito', n_colors=4)
-fig, ax = plt.subplots(figsize=(10, 6))
-make_grouped_bar(
-    ax,
+# apply_publication_style(font_size=16, axes_linewidth=2.5)
+#
+# fig, ax = plt.subplots(figsize=(10, 6))
+# make_grouped_bar(
+#     ax,
+#     categories=['Method A', 'Method B', 'Method C'],
+#     series=[vals1, vals2, vals3, vals4],
+#     labels=['Method1', 'Method2', 'Method3', 'Method4'],
+#     colors=colors  # ← 我们的色板传入这里
+# )
+# finalize_figure(fig, './figures/nature_style_with_custom_palette')
+```
     categories=['A', 'B', 'C'],
     series=[vals1, vals2, vals3, vals4],
     labels=['Method1', 'Method2', 'Method3', 'Method4'],
     colors=colors  # ← 我们的色板传入这里
 )
-fig.savefig('./figures/nature_style_with_custom_palette.svg', bbox_inches='tight')
-"""
+# finalize_figure(fig, './figures/nature_style_with_custom_palette')
 ```
 
 ---

@@ -56,19 +56,19 @@
 
 ### 示例
 
-```
+```python
 # 基线方法族（冷色，深→浅）
-baseline_dark = #3C5488
-baseline_mid  = #8491B4
-baseline_soft = #B8C4D8
+baseline_dark = '#3C5488'
+baseline_mid  = '#8491B4'
+baseline_soft = '#B8C4D8'
 
 # 提出方法族（暖色，深→浅）
-ours_strong = #E64B35
-ours_mid    = #F39B7F
-ours_soft   = #F8C4B8
+ours_strong = '#E64B35'
+ours_mid    = '#F39B7F'
+ours_soft   = '#F8C4B8'
 
 # 中性参考
-neutral = #CCCCCC
+neutral = '#CCCCCC'
 ```
 
 ---
