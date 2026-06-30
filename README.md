@@ -105,31 +105,37 @@
 
 ## 安装
 
-### Claude Code
+### 方式一：git clone（推荐）
 
 ```bash
-mkdir -p ~/.claude/skills
 git clone https://github.com/your-username/scientific-color-skill.git /tmp/scientific-color-skill
+```
+
+然后根据你使用的 AI 助手，复制到对应目录：
+
+**Claude Code：**
+```bash
+mkdir -p ~/.claude/skills
 cp -r /tmp/scientific-color-skill/scientific-color ~/.claude/skills/scientific-color
 ```
 
-### Codex / 其他 Agent
-
+**WorkBuddy：**
 ```bash
-# 方式一：npx skills-installer
-npx skills-installer add your-username/scientific-color-skill
+cp -r /tmp/scientific-color-skill/scientific-color ~/.workbuddy/skills/scientific-color
+```
 
-# 方式二：手动复制到 .agents/skills/
-git clone https://github.com/your-username/scientific-color-skill.git /tmp/scientific-color-skill
+**Codex / Cursor / 其他 Agent：**
+```bash
 cp -r /tmp/scientific-color-skill/scientific-color .agents/skills/scientific-color
 ```
 
-### WorkBuddy
+### 方式二：手动下载
 
-```bash
-git clone https://github.com/your-username/scientific-color-skill.git /tmp/scientific-color-skill
-cp -r /tmp/scientific-color-skill/scientific-color ~/.workbuddy/skills/scientific-color
-```
+如果不需要 git 历史，直接下载 `scientific-color/` 目录下的 `SKILL.md` 和 `references/` 文件夹即可。Skill 的核心就是这几个文件。
+
+### 方式三：注册到社区 Registry（未来）
+
+如果本 Skill 被收录到 [ClaudSkills](https://claudskills.com) 或 [claude-plugins.dev](https://claude-plugins.dev) 社区注册表后，将可通过 `npx skills-installer` 安装。当前请使用上述方式。
 
 安装后重启 AI 助手会话，Skill 自动被发现。
 
@@ -503,42 +509,206 @@ Skill 会自动触发，按数据类型 × 学科 × 色数推荐色板，或读
 
 ## 18 套科研色板
 
+### 色板总览
+
+![科研色板总览](assets/palettes-overview.svg)
+
+> 上图展示全部 18 套色板 + 4 学科预设的 HEX 色值。每行为一套色板，从左到右为该色板的完整颜色序列。
+
 ### 期刊色板（7 套）
 
 来自 ggsci R 包源码，每套对应真实期刊风格。
 
-| 色板 | 来源 | 色数 | 色盲安全 | 代表色值 |
-|------|------|------|---------|---------|
-| Okabe-Ito | Nature Methods | 8 | ✅ | `#E69F00 #56B4E9 #009E73 #0072B2 #D55E00 #CC79A7` |
-| NPG | Nature Reviews Cancer | 10 | 部分 | `#E64B35 #4DBBD5 #00A087 #3C5488 #8491B4` |
-| Lancet | Lancet Oncology | 9 | 部分 | `#00468B #ED0000 #42B540 #0099B4 #925E9F #ADB6B6` |
-| JCO | J. Clinical Oncology | 10 | 部分 | `#0073C2 #EFC000 #868686 #CD534C #003C67` |
-| AAAS | Science | 10 | 部分 | `#3B4992 #EE0000 #008B45 #631879 #008280` |
-| NEJM | N. Engl. J. Med. | 8 | 部分 | `#BC3C29 #0072B5 #E18727 #20854E #7876B1` |
-| JAMA | JAMA | 7 | 部分 | `#374E55 #DF8F44 #00A1D5 #B24745 #79AF97` |
+<table>
+<tr><th>色板</th><th>来源</th><th>色数</th><th>色盲安全</th><th colspan="10">色值预览</th></tr>
+<tr><td><b>Okabe-Ito</b></td><td>Nature Methods</td><td>8</td><td>✅</td>
+<td bgcolor="#E69F00" width="40" height="24" align="center"><font size="1" color="#333">#E69F00</font></td>
+<td bgcolor="#56B4E9" width="40" height="24" align="center"><font size="1" color="#333">#56B4E9</font></td>
+<td bgcolor="#009E73" width="40" height="24" align="center"><font size="1" color="#FFF">#009E73</font></td>
+<td bgcolor="#F0E442" width="40" height="24" align="center"><font size="1" color="#333">#F0E442</font></td>
+<td bgcolor="#0072B2" width="40" height="24" align="center"><font size="1" color="#FFF">#0072B2</font></td>
+<td bgcolor="#D55E00" width="40" height="24" align="center"><font size="1" color="#FFF">#D55E00</font></td>
+<td bgcolor="#CC79A7" width="40" height="24" align="center"><font size="1" color="#333">#CC79A7</font></td>
+<td bgcolor="#000000" width="40" height="24" align="center"><font size="1" color="#FFF">#000000</font></td>
+<td colspan="2"></td></tr>
+<tr><td><b>NPG</b></td><td>Nature Reviews</td><td>10</td><td>部分</td>
+<td bgcolor="#E64B35" width="36" height="24" align="center"><font size="1" color="#FFF">#E64B35</font></td>
+<td bgcolor="#4DBBD5" width="36" height="24" align="center"><font size="1" color="#333">#4DBBD5</font></td>
+<td bgcolor="#00A087" width="36" height="24" align="center"><font size="1" color="#FFF">#00A087</font></td>
+<td bgcolor="#3C5488" width="36" height="24" align="center"><font size="1" color="#FFF">#3C5488</font></td>
+<td bgcolor="#F39B7F" width="36" height="24" align="center"><font size="1" color="#333">#F39B7F</font></td>
+<td bgcolor="#8491B4" width="36" height="24" align="center"><font size="1" color="#333">#8491B4</font></td>
+<td bgcolor="#91D1C2" width="36" height="24" align="center"><font size="1" color="#333">#91D1C2</font></td>
+<td bgcolor="#DC0000" width="36" height="24" align="center"><font size="1" color="#FFF">#DC0000</font></td>
+<td bgcolor="#7E6148" width="36" height="24" align="center"><font size="1" color="#FFF">#7E6148</font></td>
+<td bgcolor="#B09C85" width="36" height="24" align="center"><font size="1" color="#333">#B09C85</font></td>
+</tr>
+<tr><td><b>Lancet</b></td><td>Lancet Oncology</td><td>9</td><td>部分</td>
+<td bgcolor="#00468B" width="40" height="24" align="center"><font size="1" color="#FFF">#00468B</font></td>
+<td bgcolor="#ED0000" width="40" height="24" align="center"><font size="1" color="#FFF">#ED0000</font></td>
+<td bgcolor="#42B540" width="40" height="24" align="center"><font size="1" color="#333">#42B540</font></td>
+<td bgcolor="#0099B4" width="40" height="24" align="center"><font size="1" color="#FFF">#0099B4</font></td>
+<td bgcolor="#925E9F" width="40" height="24" align="center"><font size="1" color="#FFF">#925E9F</font></td>
+<td bgcolor="#FDAF91" width="40" height="24" align="center"><font size="1" color="#333">#FDAF91</font></td>
+<td bgcolor="#ADB6B6" width="40" height="24" align="center"><font size="1" color="#333">#ADB6B6</font></td>
+<td bgcolor="#1B1919" width="40" height="24" align="center"><font size="1" color="#FFF">#1B1919</font></td>
+<td bgcolor="#525252" width="40" height="24" align="center"><font size="1" color="#FFF">#525252</font></td>
+<td></td></tr>
+<tr><td><b>JCO</b></td><td>J. Clin. Oncology</td><td>10</td><td>部分</td>
+<td bgcolor="#0073C2" width="36" height="24" align="center"><font size="1" color="#FFF">#0073C2</font></td>
+<td bgcolor="#EFC000" width="36" height="24" align="center"><font size="1" color="#333">#EFC000</font></td>
+<td bgcolor="#868686" width="36" height="24" align="center"><font size="1" color="#FFF">#868686</font></td>
+<td bgcolor="#CD534C" width="36" height="24" align="center"><font size="1" color="#FFF">#CD534C</font></td>
+<td bgcolor="#7AA6DC" width="36" height="24" align="center"><font size="1" color="#333">#7AA6DC</font></td>
+<td bgcolor="#003C67" width="36" height="24" align="center"><font size="1" color="#FFF">#003C67</font></td>
+<td bgcolor="#8F7700" width="36" height="24" align="center"><font size="1" color="#FFF">#8F7700</font></td>
+<td bgcolor="#4A6990" width="36" height="24" align="center"><font size="1" color="#FFF">#4A6990</font></td>
+<td bgcolor="#5F5697" width="36" height="24" align="center"><font size="1" color="#FFF">#5F5697</font></td>
+<td bgcolor="#AA6C3F" width="36" height="24" align="center"><font size="1" color="#FFF">#AA6C3F</font></td>
+</tr>
+<tr><td><b>AAAS</b></td><td>Science</td><td>10</td><td>部分</td>
+<td bgcolor="#3B4992" width="36" height="24" align="center"><font size="1" color="#FFF">#3B4992</font></td>
+<td bgcolor="#EE0000" width="36" height="24" align="center"><font size="1" color="#FFF">#EE0000</font></td>
+<td bgcolor="#008B45" width="36" height="24" align="center"><font size="1" color="#FFF">#008B45</font></td>
+<td bgcolor="#631879" width="36" height="24" align="center"><font size="1" color="#FFF">#631879</font></td>
+<td bgcolor="#008280" width="36" height="24" align="center"><font size="1" color="#FFF">#008280</font></td>
+<td bgcolor="#D4D4D4" width="36" height="24" align="center"><font size="1" color="#333">#D4D4D4</font></td>
+<td bgcolor="#BB0021" width="36" height="24" align="center"><font size="1" color="#FFF">#BB0021</font></td>
+<td bgcolor="#5F559B" width="36" height="24" align="center"><font size="1" color="#FFF">#5F559B</font></td>
+<td bgcolor="#A20056" width="36" height="24" align="center"><font size="1" color="#FFF">#A20056</font></td>
+<td bgcolor="#808180" width="36" height="24" align="center"><font size="1" color="#FFF">#808180</font></td>
+</tr>
+<tr><td><b>NEJM</b></td><td>N. Engl. J. Med.</td><td>8</td><td>部分</td>
+<td bgcolor="#BC3C29" width="40" height="24" align="center"><font size="1" color="#FFF">#BC3C29</font></td>
+<td bgcolor="#0072B5" width="40" height="24" align="center"><font size="1" color="#FFF">#0072B5</font></td>
+<td bgcolor="#E18727" width="40" height="24" align="center"><font size="1" color="#FFF">#E18727</font></td>
+<td bgcolor="#20854E" width="40" height="24" align="center"><font size="1" color="#FFF">#20854E</font></td>
+<td bgcolor="#7876B1" width="40" height="24" align="center"><font size="1" color="#FFF">#7876B1</font></td>
+<td bgcolor="#6F99AD" width="40" height="24" align="center"><font size="1" color="#FFF">#6F99AD</font></td>
+<td bgcolor="#FFDC91" width="40" height="24" align="center"><font size="1" color="#333">#FFDC91</font></td>
+<td bgcolor="#EE4C97" width="40" height="24" align="center"><font size="1" color="#333">#EE4C97</font></td>
+<td colspan="2"></td></tr>
+<tr><td><b>JAMA</b></td><td>JAMA</td><td>7</td><td>部分</td>
+<td bgcolor="#374E55" width="44" height="24" align="center"><font size="1" color="#FFF">#374E55</font></td>
+<td bgcolor="#DF8F44" width="44" height="24" align="center"><font size="1" color="#333">#DF8F44</font></td>
+<td bgcolor="#00A1D5" width="44" height="24" align="center"><font size="1" color="#FFF">#00A1D5</font></td>
+<td bgcolor="#B24745" width="44" height="24" align="center"><font size="1" color="#FFF">#B24745</font></td>
+<td bgcolor="#79AF97" width="44" height="24" align="center"><font size="1" color="#333">#79AF97</font></td>
+<td bgcolor="#6A6599" width="44" height="24" align="center"><font size="1" color="#FFF">#6A6599</font></td>
+<td bgcolor="#80796B" width="44" height="24" align="center"><font size="1" color="#FFF">#80796B</font></td>
+<td colspan="3"></td></tr>
+</table>
 
 ### 学术标准色板（7 套）
 
-| 色板 | 来源 | 色数 | 色盲安全 |
-|------|------|------|---------|
-| Paul Tol bright | SRON 技术笔记 | 7 | ✅ |
-| Paul Tol vibrant | SRON 技术笔记 | 7 | ✅ |
-| Paul Tol muted | SRON 技术笔记 | 9 | ✅ |
-| Paul Tol light | SRON 技术笔记 | 9 | 合理 |
-| Paul Tol pale | SRON 技术笔记 | 6 | 弱 |
-| ColorBrewer Set2 | ColorBrewer 2.0 | 8 | 否 |
-| ColorBrewer Set1 | ColorBrewer 2.0 | 9 | 否 |
+<table>
+<tr><th>色板</th><th>来源</th><th>色数</th><th>色盲安全</th><th colspan="9">色值预览</th></tr>
+<tr><td><b>Tol bright</b></td><td>SRON</td><td>7</td><td>✅</td>
+<td bgcolor="#4477AA" width="42" height="24" align="center"><font size="1" color="#FFF">#4477AA</font></td>
+<td bgcolor="#EE6677" width="42" height="24" align="center"><font size="1" color="#333">#EE6677</font></td>
+<td bgcolor="#228833" width="42" height="24" align="center"><font size="1" color="#FFF">#228833</font></td>
+<td bgcolor="#CCBB44" width="42" height="24" align="center"><font size="1" color="#333">#CCBB44</font></td>
+<td bgcolor="#66CCEE" width="42" height="24" align="center"><font size="1" color="#333">#66CCEE</font></td>
+<td bgcolor="#AA3377" width="42" height="24" align="center"><font size="1" color="#FFF">#AA3377</font></td>
+<td bgcolor="#BBBBBB" width="42" height="24" align="center"><font size="1" color="#333">#BBBBBB</font></td>
+<td colspan="2"></td></tr>
+<tr><td><b>Tol vibrant</b></td><td>SRON</td><td>7</td><td>✅</td>
+<td bgcolor="#EE7733" width="42" height="24" align="center"><font size="1" color="#FFF">#EE7733</font></td>
+<td bgcolor="#0077BB" width="42" height="24" align="center"><font size="1" color="#FFF">#0077BB</font></td>
+<td bgcolor="#33BBEE" width="42" height="24" align="center"><font size="1" color="#333">#33BBEE</font></td>
+<td bgcolor="#009988" width="42" height="24" align="center"><font size="1" color="#FFF">#009988</font></td>
+<td bgcolor="#CC3311" width="42" height="24" align="center"><font size="1" color="#FFF">#CC3311</font></td>
+<td bgcolor="#EE3377" width="42" height="24" align="center"><font size="1" color="#FFF">#EE3377</font></td>
+<td bgcolor="#BBBBBB" width="42" height="24" align="center"><font size="1" color="#333">#BBBBBB</font></td>
+<td colspan="2"></td></tr>
+<tr><td><b>Tol muted</b></td><td>SRON</td><td>9</td><td>✅</td>
+<td bgcolor="#332288" width="38" height="24" align="center"><font size="1" color="#FFF">#332288</font></td>
+<td bgcolor="#66CCEE" width="38" height="24" align="center"><font size="1" color="#333">#66CCEE</font></td>
+<td bgcolor="#009988" width="38" height="24" align="center"><font size="1" color="#FFF">#009988</font></td>
+<td bgcolor="#228833" width="38" height="24" align="center"><font size="1" color="#FFF">#228833</font></td>
+<td bgcolor="#CCBB44" width="38" height="24" align="center"><font size="1" color="#333">#CCBB44</font></td>
+<td bgcolor="#999933" width="38" height="24" align="center"><font size="1" color="#FFF">#999933</font></td>
+<td bgcolor="#EE6677" width="38" height="24" align="center"><font size="1" color="#333">#EE6677</font></td>
+<td bgcolor="#882255" width="38" height="24" align="center"><font size="1" color="#FFF">#882255</font></td>
+<td bgcolor="#AA4499" width="38" height="24" align="center"><font size="1" color="#FFF">#AA4499</font></td>
+</tr>
+<tr><td><b>Tol light</b></td><td>SRON</td><td>9</td><td>合理</td>
+<td bgcolor="#77AADD" width="38" height="24" align="center"><font size="1" color="#333">#77AADD</font></td>
+<td bgcolor="#EE8866" width="38" height="24" align="center"><font size="1" color="#333">#EE8866</font></td>
+<td bgcolor="#EEDD88" width="38" height="24" align="center"><font size="1" color="#333">#EEDD88</font></td>
+<td bgcolor="#99DDFF" width="38" height="24" align="center"><font size="1" color="#333">#99DDFF</font></td>
+<td bgcolor="#44BB99" width="38" height="24" align="center"><font size="1" color="#FFF">#44BB99</font></td>
+<td bgcolor="#BBCC33" width="38" height="24" align="center"><font size="1" color="#333">#BBCC33</font></td>
+<td bgcolor="#FFAABB" width="38" height="24" align="center"><font size="1" color="#333">#FFAABB</font></td>
+<td bgcolor="#AAAADD" width="38" height="24" align="center"><font size="1" color="#333">#AAAADD</font></td>
+<td bgcolor="#DDDDDD" width="38" height="24" align="center"><font size="1" color="#333">#DDDDDD</font></td>
+</tr>
+<tr><td><b>Tol pale</b></td><td>SRON</td><td>6</td><td>弱</td>
+<td bgcolor="#BBCCEE" width="48" height="24" align="center"><font size="1" color="#333">#BBCCEE</font></td>
+<td bgcolor="#CCEEFF" width="48" height="24" align="center"><font size="1" color="#333">#CCEEFF</font></td>
+<td bgcolor="#CCDDAA" width="48" height="24" align="center"><font size="1" color="#333">#CCDDAA</font></td>
+<td bgcolor="#EEEEBB" width="48" height="24" align="center"><font size="1" color="#333">#EEEEBB</font></td>
+<td bgcolor="#CCCCCC" width="48" height="24" align="center"><font size="1" color="#333">#CCCCCC</font></td>
+<td bgcolor="#FFCCCC" width="48" height="24" align="center"><font size="1" color="#333">#FFCCCC</font></td>
+<td colspan="3"></td></tr>
+<tr><td><b>CB Set2</b></td><td>ColorBrewer</td><td>8</td><td>否</td>
+<td bgcolor="#66C2A5" width="40" height="24" align="center"><font size="1" color="#333">#66C2A5</font></td>
+<td bgcolor="#FC8D62" width="40" height="24" align="center"><font size="1" color="#FFF">#FC8D62</font></td>
+<td bgcolor="#8DA0CB" width="40" height="24" align="center"><font size="1" color="#FFF">#8DA0CB</font></td>
+<td bgcolor="#E78AC3" width="40" height="24" align="center"><font size="1" color="#333">#E78AC3</font></td>
+<td bgcolor="#A6D854" width="40" height="24" align="center"><font size="1" color="#333">#A6D854</font></td>
+<td bgcolor="#FFD92F" width="40" height="24" align="center"><font size="1" color="#333">#FFD92F</font></td>
+<td bgcolor="#E5C494" width="40" height="24" align="center"><font size="1" color="#333">#E5C494</font></td>
+<td bgcolor="#B3B3B3" width="40" height="24" align="center"><font size="1" color="#333">#B3B3B3</font></td>
+<td colspan="1"></td></tr>
+<tr><td><b>CB Set1</b></td><td>ColorBrewer</td><td>9</td><td>否</td>
+<td bgcolor="#E41A1C" width="38" height="24" align="center"><font size="1" color="#FFF">#E41A1C</font></td>
+<td bgcolor="#377EB8" width="38" height="24" align="center"><font size="1" color="#FFF">#377EB8</font></td>
+<td bgcolor="#4DAF4A" width="38" height="24" align="center"><font size="1" color="#FFF">#4DAF4A</font></td>
+<td bgcolor="#984EA3" width="38" height="24" align="center"><font size="1" color="#FFF">#984EA3</font></td>
+<td bgcolor="#FF7F00" width="38" height="24" align="center"><font size="1" color="#FFF">#FF7F00</font></td>
+<td bgcolor="#FFFF33" width="38" height="24" align="center"><font size="1" color="#333">#FFFF33</font></td>
+<td bgcolor="#A65628" width="38" height="24" align="center"><font size="1" color="#FFF">#A65628</font></td>
+<td bgcolor="#F781BF" width="38" height="24" align="center"><font size="1" color="#333">#F781BF</font></td>
+<td bgcolor="#999999" width="38" height="24" align="center"><font size="1" color="#FFF">#999999</font></td>
+</tr>
+</table>
 
 ### 莫兰迪灰调方案（5 组）
 
-| 方案 | 色值 | 适用 |
-|------|------|------|
-| 冷调莫兰迪 | `#6B7A90 #8A9A87 #B8A99A #F8F6F2` | 综述/模型图 |
-| 经典学术蓝 | `#2E4A6E #3A5F8D #8EA3BF #F5F7FA #333333` | 机制图 |
-| 蓝灰双色 | `#4A6480 #A9B8D2` | 低饱和对比 |
-| 绿灰双色 | `#556F5A #A4B9A9` | 低饱和对比 |
-| 紫灰双色 | `#6A5F7D #B0A8C0` | 低饱和对比 |
-| 自然柔和色 | `#7A947E #738BA8 #C8B9A7 #444444` | 干净克制 |
+<table>
+<tr><th>方案</th><th>适用</th><th colspan="5">色值预览</th></tr>
+<tr><td><b>冷调莫兰迪</b></td><td>综述/模型图</td>
+<td bgcolor="#6B7A90" width="60" height="24" align="center"><font size="1" color="#FFF">#6B7A90</font></td>
+<td bgcolor="#8A9A87" width="60" height="24" align="center"><font size="1" color="#FFF">#8A9A87</font></td>
+<td bgcolor="#B8A99A" width="60" height="24" align="center"><font size="1" color="#333">#B8A99A</font></td>
+<td bgcolor="#F8F6F2" width="60" height="24" align="center"><font size="1" color="#333">#F8F6F2</font></td>
+<td></td></tr>
+<tr><td><b>经典学术蓝</b></td><td>机制图/信号通路</td>
+<td bgcolor="#2E4A6E" width="50" height="24" align="center"><font size="1" color="#FFF">#2E4A6E</font></td>
+<td bgcolor="#3A5F8D" width="50" height="24" align="center"><font size="1" color="#FFF">#3A5F8D</font></td>
+<td bgcolor="#8EA3BF" width="50" height="24" align="center"><font size="1" color="#333">#8EA3BF</font></td>
+<td bgcolor="#F5F7FA" width="50" height="24" align="center"><font size="1" color="#333">#F5F7FA</font></td>
+<td bgcolor="#333333" width="50" height="24" align="center"><font size="1" color="#FFF">#333333</font></td></tr>
+<tr><td><b>蓝灰双色</b></td><td>低饱和对比</td>
+<td bgcolor="#4A6480" width="60" height="24" align="center"><font size="1" color="#FFF">#4A6480</font></td>
+<td bgcolor="#A9B8D2" width="60" height="24" align="center"><font size="1" color="#333">#A9B8D2</font></td>
+<td colspan="3"></td></tr>
+<tr><td><b>绿灰双色</b></td><td>低饱和对比</td>
+<td bgcolor="#556F5A" width="60" height="24" align="center"><font size="1" color="#FFF">#556F5A</font></td>
+<td bgcolor="#A4B9A9" width="60" height="24" align="center"><font size="1" color="#333">#A4B9A9</font></td>
+<td colspan="3"></td></tr>
+<tr><td><b>紫灰双色</b></td><td>低饱和对比</td>
+<td bgcolor="#6A5F7D" width="60" height="24" align="center"><font size="1" color="#FFF">#6A5F7D</font></td>
+<td bgcolor="#B0A8C0" width="60" height="24" align="center"><font size="1" color="#333">#B0A8C0</font></td>
+<td colspan="3"></td></tr>
+<tr><td><b>自然柔和色</b></td><td>干净克制</td>
+<td bgcolor="#7A947E" width="60" height="24" align="center"><font size="1" color="#FFF">#7A947E</font></td>
+<td bgcolor="#738BA8" width="60" height="24" align="center"><font size="1" color="#FFF">#738BA8</font></td>
+<td bgcolor="#C8B9A7" width="60" height="24" align="center"><font size="1" color="#333">#C8B9A7</font></td>
+<td bgcolor="#444444" width="60" height="24" align="center"><font size="1" color="#FFF">#444444</font></td>
+<td></td></tr>
+</table>
 
 ---
 
@@ -546,39 +716,29 @@ Skill 会自动触发，按数据类型 × 学科 × 色数推荐色板，或读
 
 基于学科色彩语义惯例，从上述色板中组合的推荐方案。
 
-### 交通 Transportation
-
-| 色数 | 色值 | 语义 |
-|------|------|------|
-| 双色 | `#0073C2` + `#EFC000` | 蓝=基础设施，橙=警示流量 |
-| 三色 | `#0073C2 #EFC000 #CD534C` | + 红=事故冲突 |
-| 四色 | `#0073C2 #EFC000 #CD534C #868686` | + 灰=中性参考 |
-
-### 安全 Safety
-
-| 色数 | 色值 | 语义 |
-|------|------|------|
-| 双色 | `#D55E00` + `#009E73` | 橙=风险，绿=安全 |
-| 三色 | `#8491B4 #D55E00 #009E73` | + 灰=中性参考 |
-| 四色 | `#8491B4 #D55E00 #009E73 #0072B2` | + 蓝=系统 |
-
-**注意**：安全领域的红绿必须叠加形状/线型冗余编码，不可仅靠色区分。
-
-### AI · 人工智能
-
-| 色数 | 色值 | 语义 |
-|------|------|------|
-| 双色 | `#3C5488` + `#8491B4` | 深蓝+浅蓝灰，NeurIPS 风格 |
-| 三色 | `#3C5488 #8491B4 #CC79A7` | + 紫红强调 |
-| 四色 | `#3C5488 #8491B4 #CC79A7 #00A087` | + 绿对比 |
-
-### 人因 Human Factors
-
-| 色数 | 色值 | 语义 |
-|------|------|------|
-| 双色 | `#DF8F44` + `#00A1D5` | 暖橙=人，冷蓝=系统 |
-| 三色 | `#DF8F44 #B24745 #00A1D5` | + 红棕=认知负荷 |
-| 四色 | `#DF8F44 #B24745 #00A1D5 #79AF97` | + 绿=正常状态 |
+<table>
+<tr><th>学科</th><th>语义</th><th colspan="4">四色方案预览</th></tr>
+<tr><td><b>交通</b></td><td>蓝=工程, 橙=警示, 红=事故</td>
+<td bgcolor="#0073C2" width="60" height="24" align="center"><font size="1" color="#FFF">#0073C2</font></td>
+<td bgcolor="#EFC000" width="60" height="24" align="center"><font size="1" color="#333">#EFC000</font></td>
+<td bgcolor="#CD534C" width="60" height="24" align="center"><font size="1" color="#FFF">#CD534C</font></td>
+<td bgcolor="#868686" width="60" height="24" align="center"><font size="1" color="#FFF">#868686</font></td></tr>
+<tr><td><b>安全</b></td><td>橙=风险, 绿=安全, 灰=参考</td>
+<td bgcolor="#8491B4" width="60" height="24" align="center"><font size="1" color="#333">#8491B4</font></td>
+<td bgcolor="#D55E00" width="60" height="24" align="center"><font size="1" color="#FFF">#D55E00</font></td>
+<td bgcolor="#009E73" width="60" height="24" align="center"><font size="1" color="#FFF">#009E73</font></td>
+<td bgcolor="#0072B2" width="60" height="24" align="center"><font size="1" color="#FFF">#0072B2</font></td></tr>
+<tr><td><b>AI</b></td><td>蓝紫族, NeurIPS 风格</td>
+<td bgcolor="#3C5488" width="60" height="24" align="center"><font size="1" color="#FFF">#3C5488</font></td>
+<td bgcolor="#8491B4" width="60" height="24" align="center"><font size="1" color="#333">#8491B4</font></td>
+<td bgcolor="#CC79A7" width="60" height="24" align="center"><font size="1" color="#333">#CC79A7</font></td>
+<td bgcolor="#00A087" width="60" height="24" align="center"><font size="1" color="#FFF">#00A087</font></td></tr>
+<tr><td><b>人因</b></td><td>暖=人, 冷=系统</td>
+<td bgcolor="#DF8F44" width="60" height="24" align="center"><font size="1" color="#333">#DF8F44</font></td>
+<td bgcolor="#B24745" width="60" height="24" align="center"><font size="1" color="#FFF">#B24745</font></td>
+<td bgcolor="#00A1D5" width="60" height="24" align="center"><font size="1" color="#FFF">#00A1D5</font></td>
+<td bgcolor="#79AF97" width="60" height="24" align="center"><font size="1" color="#333">#79AF97</font></td></tr>
+</table>
 
 ---
 

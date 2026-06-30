@@ -1,0 +1,365 @@
+<svg viewBox="0 0 720 1372" width="100%" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>科研色板总览</title>
+<desc>18 套科研色板 + 4 学科预设的 HEX 色值预览</desc>
+<style>
+  .title{font-family:ui-sans-serif,system-ui,sans-serif;font-size:16px;font-weight:600;fill:#2C2C2A}
+  .gname{font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;font-weight:500;fill:#5F5E5A}
+  .pname{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;font-weight:500;fill:#2C2C2A}
+  .psrc{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;fill:#888780}
+  .hex{font-family:ui-monospace,monospace;font-size:9px}
+</style>
+<text class="title" x="20" y="28">Scientific Color Palettes — 18 套科研色板</text>
+<text class="gname" x="20" y="52">期刊色板</text>
+<text class="pname" x="20" y="84">Okabe-Ito</text>
+<text class="psrc" x="20" y="98">Nature Methods · 色盲安全</text>
+<rect x="160" y="72" width="50" height="28" rx="3" fill="#E69F00" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="89" text-anchor="middle" fill="#333333">#E69F00</text>
+<rect x="212" y="72" width="50" height="28" rx="3" fill="#56B4E9" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="89" text-anchor="middle" fill="#333333">#56B4E9</text>
+<rect x="264" y="72" width="50" height="28" rx="3" fill="#009E73" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="89" text-anchor="middle" fill="#FFFFFF">#009E73</text>
+<rect x="316" y="72" width="50" height="28" rx="3" fill="#F0E442" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="89" text-anchor="middle" fill="#333333">#F0E442</text>
+<rect x="368" y="72" width="50" height="28" rx="3" fill="#0072B2" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="89" text-anchor="middle" fill="#FFFFFF">#0072B2</text>
+<rect x="420" y="72" width="50" height="28" rx="3" fill="#D55E00" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="89" text-anchor="middle" fill="#FFFFFF">#D55E00</text>
+<rect x="472" y="72" width="50" height="28" rx="3" fill="#CC79A7" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="89" text-anchor="middle" fill="#333333">#CC79A7</text>
+<rect x="524" y="72" width="50" height="28" rx="3" fill="#000000" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="89" text-anchor="middle" fill="#FFFFFF">#000000</text>
+<text class="pname" x="20" y="128">NPG</text>
+<text class="psrc" x="20" y="142">Nature Reviews Cancer</text>
+<rect x="160" y="116" width="50" height="28" rx="3" fill="#E64B35" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="133" text-anchor="middle" fill="#FFFFFF">#E64B35</text>
+<rect x="212" y="116" width="50" height="28" rx="3" fill="#4DBBD5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="133" text-anchor="middle" fill="#333333">#4DBBD5</text>
+<rect x="264" y="116" width="50" height="28" rx="3" fill="#00A087" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="133" text-anchor="middle" fill="#FFFFFF">#00A087</text>
+<rect x="316" y="116" width="50" height="28" rx="3" fill="#3C5488" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="133" text-anchor="middle" fill="#FFFFFF">#3C5488</text>
+<rect x="368" y="116" width="50" height="28" rx="3" fill="#F39B7F" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="133" text-anchor="middle" fill="#333333">#F39B7F</text>
+<rect x="420" y="116" width="50" height="28" rx="3" fill="#8491B4" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="133" text-anchor="middle" fill="#333333">#8491B4</text>
+<rect x="472" y="116" width="50" height="28" rx="3" fill="#91D1C2" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="133" text-anchor="middle" fill="#333333">#91D1C2</text>
+<rect x="524" y="116" width="50" height="28" rx="3" fill="#DC0000" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="133" text-anchor="middle" fill="#FFFFFF">#DC0000</text>
+<rect x="576" y="116" width="50" height="28" rx="3" fill="#7E6148" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="601" y="133" text-anchor="middle" fill="#FFFFFF">#7E6148</text>
+<rect x="628" y="116" width="50" height="28" rx="3" fill="#B09C85" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="653" y="133" text-anchor="middle" fill="#333333">#B09C85</text>
+<text class="pname" x="20" y="172">Lancet</text>
+<text class="psrc" x="20" y="186">Lancet Oncology</text>
+<rect x="160" y="160" width="50" height="28" rx="3" fill="#00468B" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="177" text-anchor="middle" fill="#FFFFFF">#00468B</text>
+<rect x="212" y="160" width="50" height="28" rx="3" fill="#ED0000" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="177" text-anchor="middle" fill="#FFFFFF">#ED0000</text>
+<rect x="264" y="160" width="50" height="28" rx="3" fill="#42B540" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="177" text-anchor="middle" fill="#333333">#42B540</text>
+<rect x="316" y="160" width="50" height="28" rx="3" fill="#0099B4" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="177" text-anchor="middle" fill="#FFFFFF">#0099B4</text>
+<rect x="368" y="160" width="50" height="28" rx="3" fill="#925E9F" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="177" text-anchor="middle" fill="#FFFFFF">#925E9F</text>
+<rect x="420" y="160" width="50" height="28" rx="3" fill="#FDAF91" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="177" text-anchor="middle" fill="#333333">#FDAF91</text>
+<rect x="472" y="160" width="50" height="28" rx="3" fill="#ADB6B6" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="177" text-anchor="middle" fill="#333333">#ADB6B6</text>
+<rect x="524" y="160" width="50" height="28" rx="3" fill="#1B1919" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="177" text-anchor="middle" fill="#FFFFFF">#1B1919</text>
+<rect x="576" y="160" width="50" height="28" rx="3" fill="#525252" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="601" y="177" text-anchor="middle" fill="#FFFFFF">#525252</text>
+<text class="pname" x="20" y="216">JCO</text>
+<text class="psrc" x="20" y="230">J. Clinical Oncology</text>
+<rect x="160" y="204" width="50" height="28" rx="3" fill="#0073C2" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="221" text-anchor="middle" fill="#FFFFFF">#0073C2</text>
+<rect x="212" y="204" width="50" height="28" rx="3" fill="#EFC000" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="221" text-anchor="middle" fill="#333333">#EFC000</text>
+<rect x="264" y="204" width="50" height="28" rx="3" fill="#868686" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="221" text-anchor="middle" fill="#333333">#868686</text>
+<rect x="316" y="204" width="50" height="28" rx="3" fill="#CD534C" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="221" text-anchor="middle" fill="#FFFFFF">#CD534C</text>
+<rect x="368" y="204" width="50" height="28" rx="3" fill="#7AA6DC" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="221" text-anchor="middle" fill="#333333">#7AA6DC</text>
+<rect x="420" y="204" width="50" height="28" rx="3" fill="#003C67" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="221" text-anchor="middle" fill="#FFFFFF">#003C67</text>
+<rect x="472" y="204" width="50" height="28" rx="3" fill="#8F7700" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="221" text-anchor="middle" fill="#FFFFFF">#8F7700</text>
+<rect x="524" y="204" width="50" height="28" rx="3" fill="#4A6990" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="221" text-anchor="middle" fill="#FFFFFF">#4A6990</text>
+<rect x="576" y="204" width="50" height="28" rx="3" fill="#5F5697" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="601" y="221" text-anchor="middle" fill="#FFFFFF">#5F5697</text>
+<rect x="628" y="204" width="50" height="28" rx="3" fill="#AA6C3F" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="653" y="221" text-anchor="middle" fill="#FFFFFF">#AA6C3F</text>
+<text class="pname" x="20" y="260">AAAS</text>
+<text class="psrc" x="20" y="274">Science</text>
+<rect x="160" y="248" width="50" height="28" rx="3" fill="#3B4992" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="265" text-anchor="middle" fill="#FFFFFF">#3B4992</text>
+<rect x="212" y="248" width="50" height="28" rx="3" fill="#EE0000" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="265" text-anchor="middle" fill="#FFFFFF">#EE0000</text>
+<rect x="264" y="248" width="50" height="28" rx="3" fill="#008B45" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="265" text-anchor="middle" fill="#FFFFFF">#008B45</text>
+<rect x="316" y="248" width="50" height="28" rx="3" fill="#631879" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="265" text-anchor="middle" fill="#FFFFFF">#631879</text>
+<rect x="368" y="248" width="50" height="28" rx="3" fill="#008280" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="265" text-anchor="middle" fill="#FFFFFF">#008280</text>
+<rect x="420" y="248" width="50" height="28" rx="3" fill="#D4D4D4" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="265" text-anchor="middle" fill="#333333">#D4D4D4</text>
+<rect x="472" y="248" width="50" height="28" rx="3" fill="#BB0021" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="265" text-anchor="middle" fill="#FFFFFF">#BB0021</text>
+<rect x="524" y="248" width="50" height="28" rx="3" fill="#5F559B" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="265" text-anchor="middle" fill="#FFFFFF">#5F559B</text>
+<rect x="576" y="248" width="50" height="28" rx="3" fill="#A20056" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="601" y="265" text-anchor="middle" fill="#FFFFFF">#A20056</text>
+<rect x="628" y="248" width="50" height="28" rx="3" fill="#808180" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="653" y="265" text-anchor="middle" fill="#333333">#808180</text>
+<text class="pname" x="20" y="304">NEJM</text>
+<text class="psrc" x="20" y="318">N. Engl. J. Med.</text>
+<rect x="160" y="292" width="50" height="28" rx="3" fill="#BC3C29" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="309" text-anchor="middle" fill="#FFFFFF">#BC3C29</text>
+<rect x="212" y="292" width="50" height="28" rx="3" fill="#0072B5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="309" text-anchor="middle" fill="#FFFFFF">#0072B5</text>
+<rect x="264" y="292" width="50" height="28" rx="3" fill="#E18727" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="309" text-anchor="middle" fill="#333333">#E18727</text>
+<rect x="316" y="292" width="50" height="28" rx="3" fill="#20854E" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="309" text-anchor="middle" fill="#FFFFFF">#20854E</text>
+<rect x="368" y="292" width="50" height="28" rx="3" fill="#7876B1" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="309" text-anchor="middle" fill="#FFFFFF">#7876B1</text>
+<rect x="420" y="292" width="50" height="28" rx="3" fill="#6F99AD" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="309" text-anchor="middle" fill="#333333">#6F99AD</text>
+<rect x="472" y="292" width="50" height="28" rx="3" fill="#FFDC91" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="309" text-anchor="middle" fill="#333333">#FFDC91</text>
+<rect x="524" y="292" width="50" height="28" rx="3" fill="#EE4C97" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="309" text-anchor="middle" fill="#333333">#EE4C97</text>
+<text class="pname" x="20" y="348">JAMA</text>
+<text class="psrc" x="20" y="362">JAMA</text>
+<rect x="160" y="336" width="50" height="28" rx="3" fill="#374E55" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="353" text-anchor="middle" fill="#FFFFFF">#374E55</text>
+<rect x="212" y="336" width="50" height="28" rx="3" fill="#DF8F44" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="353" text-anchor="middle" fill="#333333">#DF8F44</text>
+<rect x="264" y="336" width="50" height="28" rx="3" fill="#00A1D5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="353" text-anchor="middle" fill="#FFFFFF">#00A1D5</text>
+<rect x="316" y="336" width="50" height="28" rx="3" fill="#B24745" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="353" text-anchor="middle" fill="#FFFFFF">#B24745</text>
+<rect x="368" y="336" width="50" height="28" rx="3" fill="#79AF97" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="353" text-anchor="middle" fill="#333333">#79AF97</text>
+<rect x="420" y="336" width="50" height="28" rx="3" fill="#6A6599" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="353" text-anchor="middle" fill="#FFFFFF">#6A6599</text>
+<rect x="472" y="336" width="50" height="28" rx="3" fill="#80796B" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="353" text-anchor="middle" fill="#FFFFFF">#80796B</text>
+<text class="gname" x="20" y="380">学术标准</text>
+<text class="pname" x="20" y="412">Tol bright</text>
+<text class="psrc" x="20" y="426">SRON · 色盲安全</text>
+<rect x="160" y="400" width="50" height="28" rx="3" fill="#4477AA" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="417" text-anchor="middle" fill="#FFFFFF">#4477AA</text>
+<rect x="212" y="400" width="50" height="28" rx="3" fill="#EE6677" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="417" text-anchor="middle" fill="#333333">#EE6677</text>
+<rect x="264" y="400" width="50" height="28" rx="3" fill="#228833" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="417" text-anchor="middle" fill="#FFFFFF">#228833</text>
+<rect x="316" y="400" width="50" height="28" rx="3" fill="#CCBB44" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="417" text-anchor="middle" fill="#333333">#CCBB44</text>
+<rect x="368" y="400" width="50" height="28" rx="3" fill="#66CCEE" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="417" text-anchor="middle" fill="#333333">#66CCEE</text>
+<rect x="420" y="400" width="50" height="28" rx="3" fill="#AA3377" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="417" text-anchor="middle" fill="#FFFFFF">#AA3377</text>
+<rect x="472" y="400" width="50" height="28" rx="3" fill="#BBBBBB" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="417" text-anchor="middle" fill="#333333">#BBBBBB</text>
+<text class="pname" x="20" y="456">Tol vibrant</text>
+<text class="psrc" x="20" y="470">SRON · 色盲安全</text>
+<rect x="160" y="444" width="50" height="28" rx="3" fill="#EE7733" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="461" text-anchor="middle" fill="#333333">#EE7733</text>
+<rect x="212" y="444" width="50" height="28" rx="3" fill="#0077BB" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="461" text-anchor="middle" fill="#FFFFFF">#0077BB</text>
+<rect x="264" y="444" width="50" height="28" rx="3" fill="#33BBEE" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="461" text-anchor="middle" fill="#333333">#33BBEE</text>
+<rect x="316" y="444" width="50" height="28" rx="3" fill="#009988" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="461" text-anchor="middle" fill="#FFFFFF">#009988</text>
+<rect x="368" y="444" width="50" height="28" rx="3" fill="#CC3311" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="461" text-anchor="middle" fill="#FFFFFF">#CC3311</text>
+<rect x="420" y="444" width="50" height="28" rx="3" fill="#EE3377" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="461" text-anchor="middle" fill="#FFFFFF">#EE3377</text>
+<rect x="472" y="444" width="50" height="28" rx="3" fill="#BBBBBB" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="461" text-anchor="middle" fill="#333333">#BBBBBB</text>
+<text class="pname" x="20" y="500">Tol muted</text>
+<text class="psrc" x="20" y="514">SRON · 色盲安全</text>
+<rect x="160" y="488" width="50" height="28" rx="3" fill="#332288" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="505" text-anchor="middle" fill="#FFFFFF">#332288</text>
+<rect x="212" y="488" width="50" height="28" rx="3" fill="#66CCEE" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="505" text-anchor="middle" fill="#333333">#66CCEE</text>
+<rect x="264" y="488" width="50" height="28" rx="3" fill="#009988" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="505" text-anchor="middle" fill="#FFFFFF">#009988</text>
+<rect x="316" y="488" width="50" height="28" rx="3" fill="#228833" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="505" text-anchor="middle" fill="#FFFFFF">#228833</text>
+<rect x="368" y="488" width="50" height="28" rx="3" fill="#CCBB44" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="505" text-anchor="middle" fill="#333333">#CCBB44</text>
+<rect x="420" y="488" width="50" height="28" rx="3" fill="#999933" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="505" text-anchor="middle" fill="#333333">#999933</text>
+<rect x="472" y="488" width="50" height="28" rx="3" fill="#EE6677" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="505" text-anchor="middle" fill="#333333">#EE6677</text>
+<rect x="524" y="488" width="50" height="28" rx="3" fill="#882255" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="505" text-anchor="middle" fill="#FFFFFF">#882255</text>
+<rect x="576" y="488" width="50" height="28" rx="3" fill="#AA4499" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="601" y="505" text-anchor="middle" fill="#FFFFFF">#AA4499</text>
+<text class="pname" x="20" y="544">Tol light</text>
+<text class="psrc" x="20" y="558">SRON · 浅色</text>
+<rect x="160" y="532" width="50" height="28" rx="3" fill="#77AADD" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="549" text-anchor="middle" fill="#333333">#77AADD</text>
+<rect x="212" y="532" width="50" height="28" rx="3" fill="#EE8866" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="549" text-anchor="middle" fill="#333333">#EE8866</text>
+<rect x="264" y="532" width="50" height="28" rx="3" fill="#EEDD88" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="549" text-anchor="middle" fill="#333333">#EEDD88</text>
+<rect x="316" y="532" width="50" height="28" rx="3" fill="#99DDFF" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="549" text-anchor="middle" fill="#333333">#99DDFF</text>
+<rect x="368" y="532" width="50" height="28" rx="3" fill="#44BB99" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="549" text-anchor="middle" fill="#333333">#44BB99</text>
+<rect x="420" y="532" width="50" height="28" rx="3" fill="#BBCC33" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="549" text-anchor="middle" fill="#333333">#BBCC33</text>
+<rect x="472" y="532" width="50" height="28" rx="3" fill="#FFAABB" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="549" text-anchor="middle" fill="#333333">#FFAABB</text>
+<rect x="524" y="532" width="50" height="28" rx="3" fill="#AAAADD" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="549" text-anchor="middle" fill="#333333">#AAAADD</text>
+<rect x="576" y="532" width="50" height="28" rx="3" fill="#DDDDDD" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="601" y="549" text-anchor="middle" fill="#333333">#DDDDDD</text>
+<text class="pname" x="20" y="588">Tol pale</text>
+<text class="psrc" x="20" y="602">SRON · 背景/高亮</text>
+<rect x="160" y="576" width="50" height="28" rx="3" fill="#BBCCEE" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="593" text-anchor="middle" fill="#333333">#BBCCEE</text>
+<rect x="212" y="576" width="50" height="28" rx="3" fill="#CCEEFF" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="593" text-anchor="middle" fill="#333333">#CCEEFF</text>
+<rect x="264" y="576" width="50" height="28" rx="3" fill="#CCDDAA" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="593" text-anchor="middle" fill="#333333">#CCDDAA</text>
+<rect x="316" y="576" width="50" height="28" rx="3" fill="#EEEEBB" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="593" text-anchor="middle" fill="#333333">#EEEEBB</text>
+<rect x="368" y="576" width="50" height="28" rx="3" fill="#CCCCCC" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="593" text-anchor="middle" fill="#333333">#CCCCCC</text>
+<rect x="420" y="576" width="50" height="28" rx="3" fill="#FFCCCC" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="593" text-anchor="middle" fill="#333333">#FFCCCC</text>
+<text class="pname" x="20" y="632">CB Set2</text>
+<text class="psrc" x="20" y="646">ColorBrewer · 柔和粉彩</text>
+<rect x="160" y="620" width="50" height="28" rx="3" fill="#66C2A5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="637" text-anchor="middle" fill="#333333">#66C2A5</text>
+<rect x="212" y="620" width="50" height="28" rx="3" fill="#FC8D62" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="637" text-anchor="middle" fill="#333333">#FC8D62</text>
+<rect x="264" y="620" width="50" height="28" rx="3" fill="#8DA0CB" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="637" text-anchor="middle" fill="#333333">#8DA0CB</text>
+<rect x="316" y="620" width="50" height="28" rx="3" fill="#E78AC3" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="637" text-anchor="middle" fill="#333333">#E78AC3</text>
+<rect x="368" y="620" width="50" height="28" rx="3" fill="#A6D854" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="637" text-anchor="middle" fill="#333333">#A6D854</text>
+<rect x="420" y="620" width="50" height="28" rx="3" fill="#FFD92F" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="637" text-anchor="middle" fill="#333333">#FFD92F</text>
+<rect x="472" y="620" width="50" height="28" rx="3" fill="#E5C494" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="637" text-anchor="middle" fill="#333333">#E5C494</text>
+<rect x="524" y="620" width="50" height="28" rx="3" fill="#B3B3B3" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="637" text-anchor="middle" fill="#333333">#B3B3B3</text>
+<text class="pname" x="20" y="676">CB Set1</text>
+<text class="psrc" x="20" y="690">ColorBrewer · 高对比</text>
+<rect x="160" y="664" width="50" height="28" rx="3" fill="#E41A1C" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="681" text-anchor="middle" fill="#FFFFFF">#E41A1C</text>
+<rect x="212" y="664" width="50" height="28" rx="3" fill="#377EB8" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="681" text-anchor="middle" fill="#FFFFFF">#377EB8</text>
+<rect x="264" y="664" width="50" height="28" rx="3" fill="#4DAF4A" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="681" text-anchor="middle" fill="#333333">#4DAF4A</text>
+<rect x="316" y="664" width="50" height="28" rx="3" fill="#984EA3" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="681" text-anchor="middle" fill="#FFFFFF">#984EA3</text>
+<rect x="368" y="664" width="50" height="28" rx="3" fill="#FF7F00" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="681" text-anchor="middle" fill="#333333">#FF7F00</text>
+<rect x="420" y="664" width="50" height="28" rx="3" fill="#FFFF33" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="681" text-anchor="middle" fill="#333333">#FFFF33</text>
+<rect x="472" y="664" width="50" height="28" rx="3" fill="#A65628" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="497" y="681" text-anchor="middle" fill="#FFFFFF">#A65628</text>
+<rect x="524" y="664" width="50" height="28" rx="3" fill="#F781BF" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="549" y="681" text-anchor="middle" fill="#333333">#F781BF</text>
+<rect x="576" y="664" width="50" height="28" rx="3" fill="#999999" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="601" y="681" text-anchor="middle" fill="#333333">#999999</text>
+<text class="gname" x="20" y="708">莫兰迪灰调</text>
+<text class="pname" x="20" y="740">冷调莫兰迪</text>
+<text class="psrc" x="20" y="754">综述/模型图</text>
+<rect x="160" y="728" width="50" height="28" rx="3" fill="#6B7A90" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="745" text-anchor="middle" fill="#FFFFFF">#6B7A90</text>
+<rect x="212" y="728" width="50" height="28" rx="3" fill="#8A9A87" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="745" text-anchor="middle" fill="#333333">#8A9A87</text>
+<rect x="264" y="728" width="50" height="28" rx="3" fill="#B8A99A" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="745" text-anchor="middle" fill="#333333">#B8A99A</text>
+<rect x="316" y="728" width="50" height="28" rx="3" fill="#F8F6F2" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="745" text-anchor="middle" fill="#333333">#F8F6F2</text>
+<text class="pname" x="20" y="784">经典学术蓝</text>
+<text class="psrc" x="20" y="798">机制图/信号通路</text>
+<rect x="160" y="772" width="50" height="28" rx="3" fill="#2E4A6E" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="789" text-anchor="middle" fill="#FFFFFF">#2E4A6E</text>
+<rect x="212" y="772" width="50" height="28" rx="3" fill="#3A5F8D" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="789" text-anchor="middle" fill="#FFFFFF">#3A5F8D</text>
+<rect x="264" y="772" width="50" height="28" rx="3" fill="#8EA3BF" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="789" text-anchor="middle" fill="#333333">#8EA3BF</text>
+<rect x="316" y="772" width="50" height="28" rx="3" fill="#F5F7FA" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="789" text-anchor="middle" fill="#333333">#F5F7FA</text>
+<rect x="368" y="772" width="50" height="28" rx="3" fill="#333333" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="789" text-anchor="middle" fill="#FFFFFF">#333333</text>
+<text class="pname" x="20" y="828">蓝灰/绿灰/紫灰</text>
+<text class="psrc" x="20" y="842">低饱和双色</text>
+<rect x="160" y="816" width="50" height="28" rx="3" fill="#4A6480" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="833" text-anchor="middle" fill="#FFFFFF">#4A6480</text>
+<rect x="212" y="816" width="50" height="28" rx="3" fill="#A9B8D2" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="833" text-anchor="middle" fill="#333333">#A9B8D2</text>
+<rect x="264" y="816" width="50" height="28" rx="3" fill="#556F5A" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="833" text-anchor="middle" fill="#FFFFFF">#556F5A</text>
+<rect x="316" y="816" width="50" height="28" rx="3" fill="#A4B9A9" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="833" text-anchor="middle" fill="#333333">#A4B9A9</text>
+<rect x="368" y="816" width="50" height="28" rx="3" fill="#6A5F7D" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="393" y="833" text-anchor="middle" fill="#FFFFFF">#6A5F7D</text>
+<rect x="420" y="816" width="50" height="28" rx="3" fill="#B0A8C0" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="445" y="833" text-anchor="middle" fill="#333333">#B0A8C0</text>
+<text class="pname" x="20" y="872">自然柔和色</text>
+<text class="psrc" x="20" y="886">干净克制</text>
+<rect x="160" y="860" width="50" height="28" rx="3" fill="#7A947E" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="877" text-anchor="middle" fill="#333333">#7A947E</text>
+<rect x="212" y="860" width="50" height="28" rx="3" fill="#738BA8" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="877" text-anchor="middle" fill="#333333">#738BA8</text>
+<rect x="264" y="860" width="50" height="28" rx="3" fill="#C8B9A7" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="877" text-anchor="middle" fill="#333333">#C8B9A7</text>
+<rect x="316" y="860" width="50" height="28" rx="3" fill="#444444" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="877" text-anchor="middle" fill="#FFFFFF">#444444</text>
+<line x1="20" y1="912" x2="700" y2="912" stroke="#E0E0E0" stroke-width="1"/>
+<text class="gname" x="20" y="932">四学科预设</text>
+<text class="pname" x="20" y="966">交通 Transportation</text>
+<text class="psrc" x="20" y="980">蓝=工程, 橙=警示, 红=事故</text>
+<rect x="160" y="954" width="50" height="28" rx="3" fill="#0073C2" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="971" text-anchor="middle" fill="#FFFFFF">#0073C2</text>
+<rect x="212" y="954" width="50" height="28" rx="3" fill="#EFC000" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="971" text-anchor="middle" fill="#333333">#EFC000</text>
+<rect x="264" y="954" width="50" height="28" rx="3" fill="#CD534C" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="971" text-anchor="middle" fill="#FFFFFF">#CD534C</text>
+<rect x="316" y="954" width="50" height="28" rx="3" fill="#868686" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="971" text-anchor="middle" fill="#333333">#868686</text>
+<text class="pname" x="20" y="1010">安全 Safety</text>
+<text class="psrc" x="20" y="1024">橙=风险, 绿=安全, 灰=参考</text>
+<rect x="160" y="998" width="50" height="28" rx="3" fill="#8491B4" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="1015" text-anchor="middle" fill="#333333">#8491B4</text>
+<rect x="212" y="998" width="50" height="28" rx="3" fill="#D55E00" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="1015" text-anchor="middle" fill="#FFFFFF">#D55E00</text>
+<rect x="264" y="998" width="50" height="28" rx="3" fill="#009E73" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="1015" text-anchor="middle" fill="#FFFFFF">#009E73</text>
+<rect x="316" y="998" width="50" height="28" rx="3" fill="#0072B2" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="1015" text-anchor="middle" fill="#FFFFFF">#0072B2</text>
+<text class="pname" x="20" y="1054">AI · 人工智能</text>
+<text class="psrc" x="20" y="1068">蓝紫族, NeurIPS 风格</text>
+<rect x="160" y="1042" width="50" height="28" rx="3" fill="#3C5488" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="1059" text-anchor="middle" fill="#FFFFFF">#3C5488</text>
+<rect x="212" y="1042" width="50" height="28" rx="3" fill="#8491B4" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="1059" text-anchor="middle" fill="#333333">#8491B4</text>
+<rect x="264" y="1042" width="50" height="28" rx="3" fill="#CC79A7" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="1059" text-anchor="middle" fill="#333333">#CC79A7</text>
+<rect x="316" y="1042" width="50" height="28" rx="3" fill="#00A087" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="1059" text-anchor="middle" fill="#FFFFFF">#00A087</text>
+<text class="pname" x="20" y="1098">人因 Human Factors</text>
+<text class="psrc" x="20" y="1112">暖=人, 冷=系统</text>
+<rect x="160" y="1086" width="50" height="28" rx="3" fill="#DF8F44" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="185" y="1103" text-anchor="middle" fill="#333333">#DF8F44</text>
+<rect x="212" y="1086" width="50" height="28" rx="3" fill="#B24745" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="237" y="1103" text-anchor="middle" fill="#FFFFFF">#B24745</text>
+<rect x="264" y="1086" width="50" height="28" rx="3" fill="#00A1D5" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="289" y="1103" text-anchor="middle" fill="#FFFFFF">#00A1D5</text>
+<rect x="316" y="1086" width="50" height="28" rx="3" fill="#79AF97" stroke="#E0E0E0" stroke-width="0.5"/>
+<text class="hex" x="341" y="1103" text-anchor="middle" fill="#333333">#79AF97</text>
+</svg>
