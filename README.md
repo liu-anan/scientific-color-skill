@@ -108,7 +108,7 @@
 ### 方式一：git clone（推荐）
 
 ```bash
-git clone https://github.com/your-username/scientific-color-skill.git /tmp/scientific-color-skill
+git clone https://github.com/liu-anan/scientific-color-skill.git /tmp/scientific-color-skill
 ```
 
 然后根据你使用的 AI 助手，复制到对应目录：
